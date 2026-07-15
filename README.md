@@ -56,12 +56,20 @@ SolasPay solves this by enabling **USDC-in → fiat-out checkout rails** with a 
 │   │   └── index.test.ts  # Mock-based SDK unit tests
 │   ├── tsconfig.json
 │   └── package.json
+├── frontend               # Merchant Dashboard & Checkout Simulator (React-TS)
+│   ├── src
+│   │   ├── App.tsx        # Main application component
+│   │   ├── index.css      # Custom UI theme styling
+│   │   └── main.tsx
+│   ├── vite.config.ts
+│   └── package.json
 ├── docs                   # Technical Documentation
 │   ├── architecture.md    # System design & payment lifecycle
 │   └── local-invoke.md    # Stellar CLI interaction recipes
 ├── .github/workflows      # CI/CD Workflows
 │   ├── ci.yml             # Linting, testing, and audits (cargo-deny & audit)
-│   └── cd.yml             # Multi-stage automated deployments (Dev, Staging, Prod)
+│   ├── cd.yml             # Multi-stage automated deployments (Dev, Staging, Prod)
+│   └── pages.yml          # Automated GitHub Pages frontend deployment pipeline
 ├── deny.toml              # cargo-deny configurations
 ├── Makefile               # Shortcuts for common tasks
 └── Cargo.toml             # Cargo workspace root
@@ -75,7 +83,17 @@ SolasPay solves this by enabling **USDC-in → fiat-out checkout rails** with a 
 - **Smart Contracts**: Stellar Soroban (Rust SDK)
 - **Stablecoin Rails**: USDC on Stellar
 - **Backend SDK**: TypeScript Node.js / Browser SDK
+- **Frontend App**: React (TypeScript + Vite)
 - **Audit & Compliance**: cargo-audit, cargo-deny (bans, licenses, advisories)
+
+---
+
+## Live Website & Demo
+
+The interactive **SolasPay Merchant Dashboard & Checkout Simulator** is hosted on GitHub Pages:
+🔗 **[Live Website Link](https://ZainabJanee.github.io/solaspay/)**
+
+*(Note: Enable GitHub Actions deployments on your repository to start the automated build pipeline).*
 
 ---
 
@@ -97,6 +115,15 @@ Run TypeScript SDK tests:
 cd sdk
 npm install
 npm run test
+```
+
+### Run Frontend Sandbox locally
+
+Run the React website locally for development:
+```bash
+cd frontend
+npm install
+npm run dev
 ```
 
 ---
