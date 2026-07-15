@@ -1,6 +1,6 @@
 # SolasPay: Stellar Stablecoin Payment Gateway
 
-[![CI](https://github.com/stellar-open-source/solaspay/actions/workflows/ci.yml/badge.svg)](https://github.com/stellar-open-source/solaspay/actions/workflows/ci.yml)
+[![CI](https://github.com/ZainabJanee/solaspay/actions/workflows/ci.yml/badge.svg)](https://github.com/ZainabJanee/solaspay/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 SolasPay is a secure and reliable payment gateway on the Stellar blockchain that enables merchants to accept crypto payments (USDC) and receive settlement in their preferred currency.
