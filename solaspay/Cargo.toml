@@ -1,0 +1,30 @@
+[package]
+name = "solaspay"
+version = "0.1.0"
+edition = "2021"
+authors = ["SolasPay Developers"]
+description = "SolasPay is a secure and reliable payment gateway on the Stellar blockchain."
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = "=21.2.0"
+ed25519-dalek = "=2.2.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "=21.2.0", features = ["testutils"] }
+proptest = "1.4.0"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = false
+panic = "abort"
+lto = true
+codegen-units = 1
+
+[profile.release-with-logs]
+inherits = "release"
+debug-assertions = true

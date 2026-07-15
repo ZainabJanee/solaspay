@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "solaspay",
+]
+resolver = "2"
+
+[patch.crates-io]
+ethnum = { path = "patches/ethnum" }
+soroban-env-host = { path = "patches/soroban-env-host" }
